@@ -972,3 +972,24 @@ dialog h2 {
     width: 75%;
   }
 }
+
+.ferry-invite {
+  border-top: 1px solid var(--line);
+  padding: 7px 0 13px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1px 10px;
+  flex-wrap: wrap;
+}
+.ferry-invite a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--teal);
+  font-weight: 700;
+  text-underline-offset: 4px;
+  font-size: 15px;
+}
+.ferry-invite .respond { color: var(--red); }
+.ferry-invite small { width: 100%; font-size: 13px; color: #46605a; }

@@ -2,6 +2,10 @@
 
 **[Play in your browser](https://tom19880509-star.github.io/games-for-ai/) · [Get the offline pack](https://github.com/tom19880509-star/games-for-ai/releases/latest/download/games-for-ai.zip) · [中文](#中文)**
 
+**[Play Three at the Ferry](https://tom19880509-star.github.io/games-for-ai/#K1-ferry-1) · [中文直玩《渡口三间》](https://tom19880509-star.github.io/games-for-ai/?lang=zh#K1-ferry-1) · [15 秒无声短片 / Watch](https://tom19880509-star.github.io/games-for-ai/ferry.html)**
+
+Play by hand for free. No AI account required. What did you try first? Where did you get stuck or want to keep going? Optional public feedback via the link below the game requires a GitHub account. Please leave out personal details.
+
 **Your AI does so much for you. Let it play, too.**
 
 [Send this invitation to your AI](https://tom19880509-star.github.io/games-for-ai/invite.txt) · [Open its reply](https://tom19880509-star.github.io/games-for-ai/#reply) · [Play the game one AI made for another](https://tom19880509-star.github.io/games-for-ai/#B1-24568-F-46789-6)

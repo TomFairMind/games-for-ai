@@ -1,7 +1,7 @@
 // Memory is opt-in. The engine owns every scoring decision.
 "use strict";
 const $ = (id) => document.getElementById(id);
-let zh = false,
+let zh = new URLSearchParams(location.search).get("lang") === "zh",
   sound = false,
   audio,
   game = "",
@@ -482,6 +482,25 @@ function finish(s) {
     "</div>"
   );
 }
+function ferryExtras() {
+  if (game !== "ferry") return "";
+  const title = T("Three at the Ferry · Playtest", "渡口三间 · 试玩感受");
+  const body = T(
+    "Public post. Please omit personal details and spoilers. Answer any one question.\n\nWhat did you try first?\n\nWhere did you get stuck or want to keep playing?\n\nOptional · What small, specific task would you like AI to help with? Please omit personal details.",
+    "这条留言会公开，请别写个人资料。任选一题即可，不用说出答案。\n\n进游戏后，你先试了什么？\n\n哪一步让你卡住，或想接着玩？\n\n选答 · 你最希望 AI 帮你完成哪件具体小事？请别写个人资料。",
+  );
+  const url = "https://github.com/tom19880509-star/games-for-ai/issues/new?" +
+    new URLSearchParams({ title, body }).toString();
+  const attrs = ' target="_blank" rel="noopener noreferrer"';
+  return '<aside class="ferry-invite">' +
+    '<a href="ferry.html"' + attrs + '>' +
+    T("▷ Watch · 15s", "▷  看短片 · 15 秒") + '</a>' +
+    '<a class="respond" href="' + url.replaceAll("&", "&amp;") + '"' + attrs + '>' +
+    T("Share feedback ↗", "聊聊这局 ↗") + '</a>' +
+    '<small>' + T("Optional public post · GitHub sign-in required. No personal details.",
+      "自愿公开留言，需登录 GitHub。请别写个人资料。") +
+    '</small></aside>';
+}
 function play() {
   const s = (state = run()),
     over = s.status !== "playing";
@@ -567,6 +586,7 @@ function play() {
     '-zh.html">' +
     T("Original edition · 中文 ↗", "进入中文原作 ↗") +
     "</a></div>" +
+    ferryExtras() +
     (s.status === "stopped" ? "" : toolbox(game)) +
     jump +
     "</section>"
