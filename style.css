@@ -766,3 +766,209 @@ summary {
 .note + .eyebrow {
   margin-top: 15px;
 }
+.breakbar,
+.clubrow,
+.lamps,
+.plans,
+.scrap,
+.souvenir {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.breakbar {
+  flex-wrap: wrap;
+  margin: 12px auto 0;
+  border-bottom: 1px dashed var(--line);
+  padding-bottom: 10px;
+}
+.breakbar button {
+  padding: 5px 12px;
+  font-size: 14px;
+}
+.breakbar .meter {
+  margin-left: auto;
+  background: #ece7d7;
+}
+.clubrow {
+  margin-top: 22px;
+  flex-wrap: wrap;
+}
+.clubrow .sea {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  gap: 16px;
+  flex: 1;
+  background: #223e50;
+  color: var(--light);
+  padding: 14px 21px;
+  min-width: 245px;
+}
+.clubrow .sea:hover {
+  background: #2e5263;
+}
+.bicon {
+  font-size: 36px;
+  color: #ffd778;
+}
+.sea b {
+  font:
+    bold 23px Georgia,
+    serif;
+}
+.sea small,
+.souvenir small {
+  display: block;
+  font-weight: 450;
+}
+.clubtools {
+  margin-top: 6px;
+}
+.clubtools button {
+  border: 0;
+  color: var(--teal);
+}
+.paper {
+  background: var(--light);
+  border: 1px solid var(--line);
+  padding: 18px;
+  border-radius: 18px;
+  margin: 20px 0;
+}
+.game h3 {
+  font-size: 25px;
+  margin: 8px 0;
+}
+.scrap {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 14px;
+  align-items: stretch;
+}
+.souvenir {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  flex-direction: column;
+  background: var(--light);
+  justify-content: space-between;
+  padding: 6px;
+}
+.souvenir button:first-child {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  width: 100%;
+  overflow-wrap: anywhere;
+}
+.souvenir svg {
+  width: 155px;
+  border-radius: 9px;
+}
+.souvenir button:last-child {
+  font-size: 13px;
+  font-weight: 400;
+}
+.swatch {
+  display: grid;
+  grid-template-columns: repeat(4, 24px);
+  gap: 2px;
+  background: #f6ecd5;
+}
+.swatch i {
+  height: 24px;
+}
+.swatch .lit {
+  background: var(--teal);
+  border-radius: 60% 0;
+}
+.lamps {
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  text-align: center;
+  font-weight: 650;
+  margin: 19px 0;
+}
+.plans {
+  gap: 20px;
+}
+.nine {
+  display: grid;
+  width: 114px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+  background: #183847;
+  padding: 8px;
+  border-radius: 15px;
+  margin: 8px auto;
+}
+.nine > * {
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #31576b;
+  color: white;
+  font: 600 14px/1 system-ui;
+  padding: 0;
+}
+.nine .lamp,
+.nine button.lamp:hover {
+  background: #ffda76;
+  color: #143635;
+  box-shadow: inset 0 0 0 3px #f9ab50;
+}
+.lamps > div > .nine {
+  width: 204px;
+  gap: 7px;
+  padding: 13px;
+}
+.nine button {
+  font-size: 20px;
+  min-height: 44px;
+}
+.nine button:not(.lamp):hover {
+  background: #446e81;
+}
+.editor > div > .nine {
+  width: 172px;
+}
+dialog input:not(#command) {
+  display: block;
+  width: 100%;
+  font: 16px system-ui;
+  border-radius: 10px;
+  padding: 11px;
+  border: 1px solid var(--line);
+  margin: 7px 0 15px;
+}
+dialog .actions {
+  margin: 10px 0;
+}
+dialog h2 {
+  line-height: 1.16;
+}
+@media (max-width: 640px) {
+  .lamps {
+    flex-direction: column;
+  }
+  .breakbar {
+    gap: 2px;
+  }
+  .breakbar button {
+    font-size: 13px;
+    padding: 5px 8px;
+  }
+  .clubrow button {
+    width: 100%;
+  }
+  .clubtools button {
+    padding: 5px;
+  }
+  .stage .lamps {
+    gap: 0;
+  }
+  .hero img {
+    width: 75%;
+  }
+}

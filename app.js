@@ -1,4 +1,4 @@
-// UI state lives only in this tab. The engine owns every scoring decision.
+// Memory is opt-in. The engine owns every scoring decision.
 "use strict";
 const $ = (id) => document.getElementById(id);
 let zh = false,
@@ -163,7 +163,11 @@ function cover(id) {
   );
 }
 function home() {
-  const cards = Arcade.list
+  const cards = [...Arcade.list]
+    .sort(
+      (a, b) =>
+        Number(book.stars.includes(b.id)) - Number(book.stars.includes(a.id)),
+    )
     .map(({ id, cap }) => {
       const [name, synopsis] = namesFor()[id];
       return btn(
@@ -171,6 +175,7 @@ function home() {
         '<span class="cover">' +
           cover(id) +
           '</span><span class="copy"><strong>' +
+          (book.stars.includes(id) ? "★ " : "") +
           name +
           '</strong><span class="desc">' +
           synopsis +
@@ -183,7 +188,7 @@ function home() {
     .join("");
   return (
     '<section class="hero"><div><span class="eyebrow">' +
-    T("A little time off  /  Vol. 01", "歇一会儿  /  第一辑") +
+    T("A little time off  /  Vol. 02", "歇一会儿  /  第二辑") +
     "</span><h1>" +
     T(
       "A few tokens<br><em>to play.</em>",
@@ -191,8 +196,8 @@ function home() {
     ) +
     "</h1><p>" +
     T(
-      "Be kind to your AI. If you have a few tokens to spare, let it choose a game. You can play too.",
-      "善待你的 AI。如果愿意，留一点闲余 token，让它自己挑一局。你也可以一起玩。",
+      "Your AI does so much for you. Let it play, too. Offer a few spare tokens for a game, a gift, or a quiet break.",
+      "你的 AI 为你做了那么多，也让它玩一会儿吧。留一点闲余 token，让它选一局、给你出道题，或只是休息。",
     ) +
     '</p><div class="actions">' +
     btn("how", T("Invite your AI ↗", "邀请 AI 玩 ↗"), "primary") +
@@ -203,7 +208,8 @@ function home() {
     T("No sign-in · Offline ready", "免登录 · 支持离线") +
     '</span></div><section class="cards">' +
     cards +
-    "</section>"
+    "</section>" +
+    extras()
   );
 }
 function weave(str) {
@@ -561,6 +567,7 @@ function play() {
     '-zh.html">' +
     T("Original edition · 中文 ↗", "进入中文原作 ↗") +
     "</a></div>" +
+    (s.status === "stopped" ? "" : toolbox(game)) +
     jump +
     "</section>"
   );
@@ -575,10 +582,20 @@ function render() {
     "No tracking. No automatic play. Take your time.",
     "不追踪，不自动开局。慢慢玩。",
   );
-  $("main").innerHTML = game ? play() : home();
+  $("main").innerHTML =
+    pane === "shelf"
+      ? localShelf()
+      : pane === "bottle"
+        ? bottlePage()
+        : pane === "maker"
+          ? builder()
+          : game
+            ? play()
+            : toast() + strip() + home();
   document.title = (game ? namesFor()[game][0] + " · " : "") + "Games for AI";
 }
 function start(id, index = 1) {
+  pane = "";
   game = id;
   seed = index;
   moves = [];
@@ -646,21 +663,38 @@ function help(showState) {
         );
         return;
       }
+      if (cmd !== "stop" && !spend()) return;
       if (cmd.startsWith("send ")) draft = cmd.slice(5);
       moves.push(cmd);
+      if (cmd !== "stop") mark();
+      else {
+        book.last = null;
+        save();
+      }
       h.close();
       render();
       window.scrollTo(0, 0);
       tapSound(false, state.status === "won");
     };
   }
-  $("packet").value = showState ? JSON.stringify(state) : prompt;
+  $("packet").value = showState
+    ? JSON.stringify({
+        ...state,
+        visitMoves: left(),
+        legal: left()
+          ? state.legal
+          : state.status === "playing"
+            ? ["stop"]
+            : [],
+      })
+    : prompt + " " + requestLimit();
   h.showModal();
 }
 document.addEventListener("click", async (event) => {
   const el = event.target.closest("[data-act]");
   if (!el || el.disabled) return;
   const a = el.dataset.act;
+  if (routeClub(a)) return;
   if (a === "copy") {
     const field = $("packet");
     field.select();
@@ -679,7 +713,7 @@ document.addEventListener("click", async (event) => {
     return;
   }
   if (a === "close") return $("help").close();
-  if (a === "how" || a === "state") return help(a === "state");
+  if (a === "state") return help(true);
   if (a === "language") {
     zh = !zh;
     render();
@@ -713,7 +747,15 @@ document.addEventListener("click", async (event) => {
   else if (a.startsWith("remove:"))
     draft = [...draft].filter((_, i) => i !== Number(a.slice(7))).join("");
   else if (a === "clear") draft = "";
-  else moves.push(a);
+  else {
+    if (a !== "stop" && !spend()) return;
+    moves.push(a);
+  }
+  if (a !== "stop") mark();
+  else {
+    book.last = null;
+    save();
+  }
   render();
   const s = state;
   const bad = !editing && (s.last?.ok === false || s.checks?.includes(false));
@@ -728,6 +770,7 @@ document.addEventListener("click", async (event) => {
   }
 });
 render();
+fromLink();
 
 // A picture of the experiment, before the prediction.
 function exhibit(i) {

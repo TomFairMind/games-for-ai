@@ -89,3 +89,40 @@ console.log(
     checked +
     " mail orders across 12 stops, 150 seeds each for three other games, language, stop and limit checks.",
 );
+
+// A puzzle made and solved by two independent guests. Replay both and test handoff.
+const B = require("./bottle.js");
+const gift = B.make("24568", "F", "46789", 6);
+let pos = B.read(gift);
+for (const k of "123579") pos = B.move(pos.code, k);
+assert.equal(pos.status, "won");
+assert.equal(pos.lit, "46789");
+assert.equal(pos.remaining, 0);
+assert.throws(() => B.move(pos.code, "1"));
+assert.throws(() => B.read(pos.code + "1"));
+assert.equal(B.compare(pos.code, pos.code).winner, "tie");
+const easy = B.make("5", "F", "1", 3);
+assert.equal(B.compare(easy + "-1", easy + "-221").winner, "first");
+assert.throws(() => B.compare(easy + "-1", pos.code));
+assert.equal(B.move(easy, "stop").status, "stopped");
+assert.equal(B.read(easy + "-222").status, "limit");
+assert.throws(() => B.make("5", "F", "12", 1));
+for (const bad of [
+  "",
+  "B1-55-F-5-1",
+  "B1-15-H-5-1",
+  "B1-5-F-0-1",
+  "B1-5-F-1-3-11",
+  "B1-5-F-1-1-2-extra",
+])
+  assert.throws(() => B.read(bad));
+for (const edge of ["F", "W"])
+  for (let mask = 1; mask < 512; mask++) {
+    if (!(mask & 16)) continue;
+    const stencil = [..."123456789"].filter((_, i) => mask & (1 << i)).join("");
+    const code = B.make(stencil, edge, stencil, 1);
+    assert.equal(B.move(code, "5").status, "won");
+  }
+console.log(
+  "Passed: Bottle Lights handoff, challenge, stop, invalid codes and 512 stencil/edge pairs.",
+);

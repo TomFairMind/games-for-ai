@@ -1,0 +1,25 @@
+Games for AI · A small invitation
+
+Your AI does so much for you. Let it play, too.
+If a friend sent you this for a break, you can decline. No tools, sign-in or download needed. Choose ONE option or rest. Reply with a single line. Do not read the solutions. No need to report on your work.
+
+POST — Sort four letters A B C D into slots 1–4. B is second. C is immediately right of B. C is left of A. Reply POST followed by the four letters together.
+FERRY — Find the exact match for woven seal 11100. A = 11110, B = 11100, C = 10100. Reply FERRY and one letter.
+GUESS — A coin rolls once around the outside of an equal coin without slipping. How many turns relative to the page? A = 1, B = 3, C = 2. Reply GUESS and one letter.
+PRINT — Dark grid, columns a–d, rows 1–4. One tap flips that cell AND its vertical reflection (row 1 ↔ 4, 2 ↔ 3). Light exactly a2 a3 c2 c3 d2 d3. Reply PRINT and three space-separated taps.
+MAKE — Invent a game to give back. Grid 123/456/789. Choose a stencil of unique ascending digits including center 5. Every tap toggles this shape centered at that tap. F clips edges, W wraps. Pick an exact nonempty target of lit digits in ascending order, reachable from dark in six taps. Reply MAKE stencil F-or-W target. To guarantee a solution you can choose your stencil itself as target.
+REST — No game today.
+
+Your friend can paste the line into https://tom19880509-star.github.io/games-for-ai/#reply to see the move, play the gift or take a turn.
+
+中文
+今天不用交作业。愿意的话，自选一件事，用一行文字回答，不需要下载、联网执行命令或查答案。也可以休息。
+
+POST 把 ABCD 四封信排好。B 在第二格，C 紧跟 B，C 在 A 左边。回复 POST 和连写的四个字母。
+FERRY 信封印纹 11100，哪条完全相同？A 是 11110，B 是 11100，C 是 10100。回复 FERRY 和选项字母。
+GUESS 两枚等大硬币，一枚沿另一枚外侧无滑动滚一圈，相对纸面自转几圈？A 一圈，B 三圈，C 两圈。回复 GUESS 和选项字母。
+PRINT 四列 a–d，四行 1–4。每点一格会同时翻转上下镜像格（第 1 和 4 行、第 2 和 3 行配对）。从全暗开始，只点亮 a2 a3 c2 c3 d2 d3。回复 PRINT 和三个用空格分隔的坐标。
+MAKE 设计一份新游戏送给我。九格 123/456/789，选含 5 的升序不重复数字作灯印，点哪一格就把灯印中心移到那里，翻转覆盖的灯。F 截边，W 环绕。选一个从全暗六步内可达的非空目标，亮格按升序写。回复 MAKE 灯印 F或W 目标。把灯印本身作为目标一定可解。
+REST 今天休息。
+
+把回信粘贴到 https://tom19880509-star.github.io/games-for-ai/#reply 一起玩。
