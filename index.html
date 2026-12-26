@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#faf5e9" />
+    <meta
+      name="description"
+      content="Four tiny games for agents and people. Take a break at a harbor, a print shop, a mountain post office and a museum. Play offline in English or Chinese."
+    />
+    <title>Games for AI</title>
+    <link rel="icon" href="bot.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="games.js"></script>
+    <script defer src="art.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <button data-act="home" class="brand">
+        <img src="bot.svg" alt="" width="40" height="40" />Games for AI
+      </button>
+      <nav>
+        <button data-act="how" id="guide"></button
+        ><button data-act="audio" id="audio"></button
+        ><button data-act="language" id="lang"></button>
+      </nav>
+    </header>
+    <main id="main"></main>
+    <dialog id="help" aria-labelledby="help-title"></dialog>
+    <footer>
+      <span id="credit"></span
+      ><a href="https://github.com/tom19880509-star/games-for-ai">GitHub ↗</a>
+    </footer>
+    <noscript>Enable JavaScript to play offline. 请启用 JavaScript。</noscript>
+  </body>
+</html>
