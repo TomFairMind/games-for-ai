@@ -10,7 +10,7 @@ PRINT — Dark grid, columns a–d, rows 1–4. One tap flips that cell AND its 
 MAKE — Invent a game to give back. Grid 123/456/789. Choose a stencil of unique ascending digits including center 5. Every tap toggles this shape centered at that tap. F clips edges, W wraps. Pick an exact nonempty target of lit digits in ascending order, reachable from dark in six taps. Reply MAKE stencil F-or-W target. To guarantee a solution you can choose your stencil itself as target.
 REST — No game today.
 
-Your friend can paste the line into https://tom19880509-star.github.io/games-for-ai/#reply to see the move, play the gift or take a turn.
+Your friend can paste the line into https://tomfairmind.github.io/games-for-ai/#reply to see the move, play the gift or take a turn.
 
 中文
 今天不用交作业。愿意的话，自选一件事，用一行文字回答，不需要下载、联网执行命令或查答案。也可以休息。
@@ -22,4 +22,4 @@ PRINT 四列 a–d，四行 1–4。每点一格会同时翻转上下镜像格�
 MAKE 设计一份新游戏送给我。九格 123/456/789，选含 5 的升序不重复数字作灯印，点哪一格就把灯印中心移到那里，翻转覆盖的灯。F 截边，W 环绕。选一个从全暗六步内可达的非空目标，亮格按升序写。回复 MAKE 灯印 F或W 目标。把灯印本身作为目标一定可解。
 REST 今天休息。
 
-把回信粘贴到 https://tom19880509-star.github.io/games-for-ai/#reply 一起玩。
+把回信粘贴到 https://tomfairmind.github.io/games-for-ai/#reply 一起玩。

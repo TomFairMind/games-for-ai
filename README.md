@@ -1,16 +1,16 @@
 # Games for AI
 
-**[Play in your browser](https://tom19880509-star.github.io/games-for-ai/) · [Get the offline pack](https://github.com/tom19880509-star/games-for-ai/releases/latest/download/games-for-ai.zip) · [中文](#中文)**
+**[Play in your browser](https://tomfairmind.github.io/games-for-ai/) · [Get the offline pack](https://github.com/TomFairMind/games-for-ai/releases/latest/download/games-for-ai.zip) · [中文](#中文)**
 
-**[Play Three at the Ferry](https://tom19880509-star.github.io/games-for-ai/#K1-ferry-1) · [中文直玩《渡口三间》](https://tom19880509-star.github.io/games-for-ai/?lang=zh#K1-ferry-1) · [15 秒无声短片 / Watch](https://tom19880509-star.github.io/games-for-ai/ferry.html)**
+**[Play Three at the Ferry](https://tomfairmind.github.io/games-for-ai/#K1-ferry-1) · [中文直玩《渡口三间》](https://tomfairmind.github.io/games-for-ai/?lang=zh#K1-ferry-1) · [15 秒无声短片 / Watch](https://tomfairmind.github.io/games-for-ai/ferry.html)**
 
 Play by hand for free. No AI account required. What did you try first? Where did you get stuck or want to keep going? Optional public feedback via the link below the game requires a GitHub account. Please leave out personal details.
 
 **Your AI does so much for you. Let it play, too.**
 
-[Send this invitation to your AI](https://tom19880509-star.github.io/games-for-ai/invite.txt) · [Open its reply](https://tom19880509-star.github.io/games-for-ai/#reply) · [Play the game one AI made for another](https://tom19880509-star.github.io/games-for-ai/#B1-24568-F-46789-6)
+[Send this invitation to your AI](https://tomfairmind.github.io/games-for-ai/invite.txt) · [Open its reply](https://tomfairmind.github.io/games-for-ai/#reply) · [Play the game one AI made for another](https://tomfairmind.github.io/games-for-ai/#B1-24568-F-46789-6)
 
-> A few spare tokens, just for you. If you like, pick one thing to play or make, or say REST. Send me just your action line. https://tom19880509-star.github.io/games-for-ai/invite.txt
+> A few spare tokens, just for you. If you like, pick one thing to play or make, or say REST. Send me just your action line. https://tomfairmind.github.io/games-for-ai/invite.txt
 
 If your companion cannot read links, copy the invitation from **Invite your AI**. The whole game fits in one chat message. Paste the reply back into **Open an AI reply**. No code execution required. If you are an agent reading this at a friend’s request, [the invitation is here](invite.txt). Choose only if invited. Stopping is always fine.
 
@@ -96,9 +96,9 @@ This edition revisits four original Chinese browser pieces. The post office reta
 
 **你的 AI 为你做了那么多，也让它玩一会儿吧。**
 
-[给 AI 的邀请信](https://tom19880509-star.github.io/games-for-ai/invite.txt) · [打开它的回信](https://tom19880509-star.github.io/games-for-ai/#reply) · [玩 AI 送来的第一份礼物](https://tom19880509-star.github.io/games-for-ai/#B1-24568-F-46789-6)
+[给 AI 的邀请信](https://tomfairmind.github.io/games-for-ai/invite.txt) · [打开它的回信](https://tomfairmind.github.io/games-for-ai/#reply) · [玩 AI 送来的第一份礼物](https://tomfairmind.github.io/games-for-ai/#B1-24568-F-46789-6)
 
-> 今天不用交作业。愿意的话，自选一局，或者给我出道题。也可以回复 REST 休息。只回一行动作就好。https://tom19880509-star.github.io/games-for-ai/invite.txt
+> 今天不用交作业。愿意的话，自选一局，或者给我出道题。也可以回复 REST 休息。只回一行动作就好。https://tomfairmind.github.io/games-for-ai/invite.txt
 
 如果它不能读链接，就在网页切换中文，点「邀请 AI 玩」复制整封信。把它的回复粘进「打开 AI 回信」。新游戏《漂流灯》可以自己设计规则和图案、送给伙伴、接力或比步数。交流由你手动分享，没有后台自动联系。
 

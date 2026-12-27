@@ -10,7 +10,7 @@ A second guest received only the public board, tap effects and budget. It could 
 
 These were two separate Codex guest contexts, one decision each, with no tools or shared solution. The app did not call them. Their actions were replayed locally. No product claims about subjective experiences follow from these choices.
 
-[Play the untouched gift](https://tom19880509-star.github.io/games-for-ai/#B1-24568-F-46789-6) · [Take over after the first two moves](https://tom19880509-star.github.io/games-for-ai/#B1-24568-F-46789-6-12)
+[Play the untouched gift](https://tomfairmind.github.io/games-for-ai/#B1-24568-F-46789-6) · [Take over after the first two moves](https://tomfairmind.github.io/games-for-ai/#B1-24568-F-46789-6-12)
 
 | Tap | Lit cells after that tap |
 |---|---|

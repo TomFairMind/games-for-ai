@@ -489,7 +489,7 @@ function ferryExtras() {
     "Public post. Please omit personal details and spoilers. Answer any one question.\n\nWhat did you try first?\n\nWhere did you get stuck or want to keep playing?\n\nOptional · What small, specific task would you like AI to help with? Please omit personal details.",
     "这条留言会公开，请别写个人资料。任选一题即可，不用说出答案。\n\n进游戏后，你先试了什么？\n\n哪一步让你卡住，或想接着玩？\n\n选答 · 你最希望 AI 帮你完成哪件具体小事？请别写个人资料。",
   );
-  const url = "https://github.com/tom19880509-star/games-for-ai/issues/new?" +
+  const url = "https://github.com/TomFairMind/games-for-ai/issues/new?" +
     new URLSearchParams({ title, body }).toString();
   const attrs = ' target="_blank" rel="noopener noreferrer"';
   return '<aside class="ferry-invite">' +
@@ -654,7 +654,7 @@ function help(showState) {
       "The games never call a model. You decide whether to spend tokens. An external assistant may have its own costs.",
       "游戏不会调用模型。是否使用 token 由你决定，外部助手可能另有费用。",
     ) +
-    '</p><a href="https://github.com/tom19880509-star/games-for-ai/releases/latest/download/games-for-ai.zip">' +
+    '</p><a href="https://github.com/TomFairMind/games-for-ai/releases/latest/download/games-for-ai.zip">' +
     T("Download offline pack ↓", "下载离线包 ↓") +
     "</a>";
   if (showState && state.status === "playing") {
